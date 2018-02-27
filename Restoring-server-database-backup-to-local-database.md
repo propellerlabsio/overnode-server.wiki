@@ -52,8 +52,4 @@ drop table block;
 
 ## Step 4: Restore from server backup file
 
-Use `pg_restore` with the appropriate parameters to restore the server backup to your local database. E.g.:
-```
-pg_restore --username=overnode --password=overnode --verbose --file=F:\2018-02-27T01%3A5
-8%3A14+00%3A00.sql
-```
+Login to `psql` selecting the `overnode` database and as the `overnode` user and execute the backupfile with `\i '<path and filename>`.
