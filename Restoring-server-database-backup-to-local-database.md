@@ -9,7 +9,7 @@ pg_dump --dbname=overnode --username=overnode --password=overnode --file=overnod
 
 # Step 2: Identify list of overnode tables
 
-While logged in to the overnode database using `psql`, run the following statement:
+While logged in to the overnode database **with the overnode user** using `psql`, run the following statement:
 
 ```
 SELECT table_name
