@@ -54,6 +54,6 @@ drop table block;
 
 Use `pg_restore` with the appropriate parameters to restore the server backup to your local database. E.g.:
 ```
-pg_restore --username=overnode --password=overnode --file=F:\2018-02-27T01%3A5
+pg_restore --username=overnode --password=overnode --verbose --file=F:\2018-02-27T01%3A5
 8%3A14+00%3A00.sql
 ```
