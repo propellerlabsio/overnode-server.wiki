@@ -53,3 +53,5 @@ drop table block;
 ## Step 4: Restore from server backup file
 
 Login to `psql` selecting the `overnode` database and as the `overnode` user and execute the backupfile with `\i '<path and filename>`.
+
+This will probably take a very long time...
