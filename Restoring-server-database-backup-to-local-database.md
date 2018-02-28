@@ -56,6 +56,5 @@ Run pg_restore adjusting the parameters as appropriate, e.g.:
 ```
 pg_restore --format=c --dbname=overnode --username=overnode --password=overnode --file=20180228071518.backup
 ```
-Login to `psql` selecting the `overnode` database and as the `overnode` user and execute the backupfile with `\i '<path and filename>`.
 
-This will probably take a very long time...
+This will probably take a very long time to complete...
