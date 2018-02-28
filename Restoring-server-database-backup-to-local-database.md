@@ -4,7 +4,7 @@
 
 Unless your local database is totally corrupted, you may wish to back it up before proceeding.  Run `pg_dump` with the appropriate parameters to make a back up.  E.g.:
 ```
-pg_dump --dbname=overnode --username=overnode --password=overnode --file=overnode_local_dump.sql
+pg_dump --format=c --dbname=overnode --username=overnode --password=overnode --file=overnode_local_dump.backup
 ```
 
 ## Step 2: Identify list of overnode tables
@@ -52,6 +52,10 @@ drop table block;
 
 ## Step 4: Restore from server backup file
 
+Run pg_restore adjusting the parameters as appropriate, e.g.:
+```
+pg_restore --format=c --dbname=overnode --username=overnode --password=overnode --file=20180228071518.backup
+```
 Login to `psql` selecting the `overnode` database and as the `overnode` user and execute the backupfile with `\i '<path and filename>`.
 
 This will probably take a very long time...
